@@ -14,11 +14,11 @@ x install cosign
 
 ## Code insight
 
-Total: **42,123** lines of code across **350** files in the top 5 languages.
+Total: **42,243** lines of code across **350** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 41,347 | 6,911 | 6,236 | 334 |
+| Go | 41,467 | 6,912 | 6,244 | 334 |
 | Makefile | 171 | 43 | 42 | 3 |
 | Yaml | 170 | 55 | 18 | 4 |
 | Sh | 157 | 137 | 56 | 8 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.6` (2026-11-25)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-01
 - **Assets in release**: 83
 
 ## Popularity
 
-- **Stars**: 6,490 · **Forks**: 858 · **Open issues**: 1,239 · **Contributors**: 280
+- **Stars**: 6,495 · **Forks**: 859 · **Open issues**: 1,240 · **Contributors**: 280
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 3261 · **Open PRs**: 35 · **Closed issues**: 1123 · **Open issues**: 116 · **Commits**: 3312
+- **Releases**: 78 · **Merged PRs**: 3263 · **Open PRs**: 42 · **Closed issues**: 1123 · **Open issues**: 117 · **Commits**: 3315
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 35 | 10 | 2 | 7 | 32 |
-| last60d | 2026-10-01 | 3 | 57 | 12 | 4 | 14 | 58 |
-| 90d | 2026-09-01 | 3 | 88 | 14 | 10 | 17 | 85 |
-| last180d | 2026-06-03 | 8 | 175 | 21 | 34 | 19 | 168 |
-| 360d | 2025-12-05 | 14 | 335 | 29 | 80 | 36 | 328 |
-| last720d | 2024-12-10 | 24 | 694 | 34 | 180 | 60 | 698 |
+| 30d | 2026-11-01 | 2 | 37 | 17 | 1 | 8 | 35 |
+| last60d | 2026-10-02 | 3 | 56 | 19 | 4 | 15 | 61 |
+| 90d | 2026-09-02 | 3 | 85 | 21 | 9 | 17 | 88 |
+| last180d | 2026-06-04 | 8 | 176 | 28 | 34 | 20 | 171 |
+| 360d | 2025-12-06 | 14 | 337 | 36 | 80 | 37 | 331 |
+| last720d | 2024-12-11 | 24 | 694 | 41 | 179 | 61 | 699 |
 
 ## Release assets
 
@@ -161,4 +161,4 @@ Install metadata for cosign lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:12:38Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:52:42Z._
