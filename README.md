@@ -14,11 +14,11 @@ x install cosign
 
 ## Code insight
 
-Total: **42,243** lines of code across **350** files in the top 5 languages.
+Total: **42,576** lines of code across **351** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 41,467 | 6,912 | 6,244 | 334 |
+| Go | 41,800 | 6,950 | 6,264 | 335 |
 | Makefile | 171 | 43 | 42 | 3 |
 | Yaml | 170 | 55 | 18 | 4 |
 | Sh | 157 | 137 | 56 | 8 |
@@ -26,7 +26,7 @@ Total: **42,243** lines of code across **350** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.7 / 10**
+Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
@@ -41,28 +41,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.1.6` (2026-11-25)
-- **Last commit**: 2026-12-01
+- **Latest**: `v2.6.6` (2026-12-03)
+- **Last commit**: 2026-12-04
 - **Assets in release**: 83
 
 ## Popularity
 
-- **Stars**: 6,497 · **Forks**: 858 · **Open issues**: 1,240 · **Contributors**: 281
+- **Stars**: 6,503 · **Forks**: 862 · **Open issues**: 1,240 · **Contributors**: 267
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 3271 · **Open PRs**: 40 · **Closed issues**: 1123 · **Open issues**: 117 · **Commits**: 3315
+- **Releases**: 79 · **Merged PRs**: 3275 · **Open PRs**: 39 · **Closed issues**: 1124 · **Open issues**: 116 · **Commits**: 3318
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 39 | 15 | 1 | 8 | 35 |
-| last60d | 2026-10-03 | 3 | 58 | 17 | 4 | 15 | 61 |
-| 90d | 2026-09-03 | 3 | 87 | 19 | 9 | 17 | 88 |
-| last180d | 2026-06-05 | 8 | 182 | 26 | 34 | 20 | 171 |
-| 360d | 2025-12-07 | 14 | 344 | 34 | 80 | 37 | 331 |
-| last720d | 2024-12-12 | 24 | 698 | 39 | 178 | 61 | 698 |
+| 30d | 2026-11-04 | 3 | 39 | 14 | 2 | 7 | 38 |
+| last60d | 2026-10-05 | 4 | 60 | 16 | 5 | 14 | 64 |
+| 90d | 2026-09-05 | 4 | 86 | 18 | 10 | 16 | 91 |
+| last180d | 2026-06-07 | 9 | 186 | 25 | 32 | 19 | 174 |
+| 360d | 2025-12-09 | 15 | 345 | 33 | 80 | 35 | 334 |
+| last720d | 2024-12-14 | 25 | 701 | 38 | 178 | 60 | 697 |
 
 ## Release assets
 
@@ -161,4 +161,4 @@ Install metadata for cosign lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:12:50Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:45:35Z._
