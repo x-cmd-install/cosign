@@ -47,22 +47,22 @@ x install cosign
 
 ## 流行度
 
-- **Star**: 6,521 · **Fork**: 870 · **开放 issue**: 1,251 · **贡献者**: 269
+- **Star**: 6,523 · **Fork**: 869 · **开放 issue**: 1,252 · **贡献者**: 269
 
 ## 累计统计
 
-- **发布数**: 79 · **已合并 PR**: 3289 · **开放 PR**: 39 · **已关闭 issue**: 1129 · **开放 issue**: 122 · **提交数**: 3332
+- **发布数**: 79 · **已合并 PR**: 3289 · **开放 PR**: 41 · **已关闭 issue**: 1129 · **开放 issue**: 123 · **提交数**: 3332
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 47 | 13 | 6 | 12 | 42 |
-| last60d | 2026-10-12 | 4 | 73 | 14 | 9 | 21 | 78 |
-| 90d | 2026-09-12 | 4 | 92 | 16 | 14 | 23 | 99 |
-| last180d | 2026-06-14 | 8 | 182 | 23 | 35 | 26 | 176 |
-| 360d | 2025-12-16 | 14 | 352 | 33 | 83 | 43 | 348 |
-| last720d | 2024-12-21 | 25 | 709 | 38 | 181 | 65 | 701 |
+| 30d | 2026-11-12 | 3 | 46 | 14 | 6 | 13 | 42 |
+| last60d | 2026-10-13 | 4 | 72 | 16 | 9 | 21 | 78 |
+| 90d | 2026-09-13 | 4 | 92 | 18 | 14 | 24 | 99 |
+| last180d | 2026-06-15 | 8 | 178 | 24 | 35 | 27 | 176 |
+| 360d | 2025-12-17 | 14 | 352 | 35 | 83 | 44 | 348 |
+| last720d | 2024-12-22 | 25 | 709 | 40 | 180 | 66 | 701 |
 
 ## Release 资产
 
@@ -152,22 +152,6 @@ x install cosign
 | [cosign_checksums.txt.sigstore.json](https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign_checksums.txt.sigstore.json) | 6.6 KiB | `other` |
 | [release-cosign.pub](https://github.com/sigstore/cosign/releases/download/v3.1.6/release-cosign.pub) | 178 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cosign) 上共有 **138** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**82** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.1.1` | ⚠️ outdated |
-| Debian 14 | `3.1.1` | ⚠️ outdated |
-| Debian 13 | `2.5.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.6.2` | ⚠️ outdated |
-| Arch | `3.1.3` | ⚠️ outdated |
-| Homebrew | `3.1.6` | ✅ latest |
-| Nix unstable | `3.1.6` | ✅ latest |
-| Alpine edge | `3.1.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.1.6` | ✅ latest |
-
 ## 改进这些数据
 
 cosign 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `cosign` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -177,4 +161,4 @@ cosign 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:24:14Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:24:27Z._
