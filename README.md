@@ -14,11 +14,11 @@ x install cosign
 
 ## Code insight
 
-Total: **39,986** lines of code across **334** files in the top 5 languages.
+Total: **39,915** lines of code across **332** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 39,210 | 6,590 | 5,906 | 318 |
+| Go | 39,139 | 6,559 | 5,890 | 316 |
 | Makefile | 171 | 43 | 42 | 3 |
 | Yaml | 170 | 55 | 18 | 4 |
 | Sh | 157 | 137 | 56 | 8 |
@@ -26,7 +26,7 @@ Total: **39,986** lines of code across **334** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.7 / 10**
+Overall score: **8.8 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.7` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 83
 
 ## Popularity
 
-- **Stars**: 6,542 · **Forks**: 877 · **Open issues**: 1,256 · **Contributors**: 270
+- **Stars**: 6,547 · **Forks**: 878 · **Open issues**: 1,256 · **Contributors**: 271
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 3305 · **Open PRs**: 46 · **Closed issues**: 1131 · **Open issues**: 125 · **Commits**: 3345
+- **Releases**: 80 · **Merged PRs**: 3308 · **Open PRs**: 43 · **Closed issues**: 1132 · **Open issues**: 124 · **Commits**: 3348
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 59 | 19 | 7 | 14 | 48 |
-| last60d | 2026-10-19 | 5 | 85 | 20 | 9 | 20 | 84 |
-| 90d | 2026-09-19 | 5 | 106 | 22 | 13 | 26 | 105 |
-| last180d | 2026-06-21 | 9 | 192 | 29 | 35 | 29 | 187 |
-| 360d | 2025-12-23 | 15 | 362 | 40 | 82 | 46 | 357 |
-| last720d | 2024-12-28 | 26 | 717 | 45 | 180 | 68 | 708 |
+| 30d | 2026-11-19 | 4 | 59 | 16 | 7 | 13 | 51 |
+| last60d | 2026-10-20 | 5 | 86 | 17 | 10 | 19 | 87 |
+| 90d | 2026-09-20 | 5 | 109 | 19 | 14 | 25 | 108 |
+| last180d | 2026-06-22 | 9 | 193 | 26 | 36 | 28 | 190 |
+| 360d | 2025-12-24 | 15 | 365 | 37 | 83 | 45 | 360 |
+| last720d | 2024-12-29 | 26 | 720 | 42 | 181 | 67 | 711 |
 
 ## Release assets
 
@@ -152,22 +152,6 @@ Lowest-scoring checks:
 | [cosign_checksums.txt.sigstore.json](https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign_checksums.txt.sigstore.json) | 6.2 KiB | `other` |
 | [release-cosign.pub](https://github.com/sigstore/cosign/releases/download/v3.1.7/release-cosign.pub) | 178 B | `other` |
 
-## Distribution status
-
-Reported by **137** distros on [repology.org](https://repology.org/project/cosign). **3** are ✅ on the latest upstream release, **90** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.1.1` | ⚠️ outdated |
-| Debian 14 | `3.1.1` | ⚠️ outdated |
-| Debian 13 | `2.5.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.6.2` | ⚠️ outdated |
-| Arch | `3.1.3` | ⚠️ outdated |
-| Homebrew | `3.1.7` | ✅ latest |
-| Nix unstable | `3.1.6` | ⚠️ outdated |
-| Alpine edge | `3.1.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.1.6` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for cosign lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cosign` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -177,4 +161,4 @@ Install metadata for cosign lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:28:37Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:23:14Z._
