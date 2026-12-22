@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.7` (2026-12-17)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 83
 
 ## Popularity
 
-- **Stars**: 6,553 · **Forks**: 879 · **Open issues**: 1,256 · **Contributors**: 271
+- **Stars**: 6,558 · **Forks**: 879 · **Open issues**: 1,256 · **Contributors**: 271
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 3308 · **Open PRs**: 44 · **Closed issues**: 1132 · **Open issues**: 124 · **Commits**: 3348
+- **Releases**: 80 · **Merged PRs**: 3316 · **Open PRs**: 45 · **Closed issues**: 1132 · **Open issues**: 124 · **Commits**: 3356
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 57 | 16 | 7 | 13 | 35 |
-| last60d | 2026-10-22 | 4 | 83 | 18 | 10 | 19 | 82 |
-| 90d | 2026-09-22 | 5 | 106 | 20 | 14 | 25 | 102 |
-| last180d | 2026-06-24 | 9 | 193 | 27 | 36 | 28 | 189 |
-| 360d | 2025-12-26 | 15 | 365 | 38 | 83 | 45 | 355 |
-| last720d | 2024-12-31 | 26 | 719 | 43 | 181 | 66 | 710 |
+| 30d | 2026-11-22 | 4 | 64 | 18 | 7 | 13 | 43 |
+| last60d | 2026-10-23 | 4 | 91 | 19 | 10 | 19 | 90 |
+| 90d | 2026-09-23 | 5 | 112 | 21 | 14 | 25 | 110 |
+| last180d | 2026-06-25 | 9 | 200 | 28 | 36 | 28 | 197 |
+| 360d | 2025-12-27 | 15 | 373 | 39 | 83 | 45 | 363 |
+| last720d | 2025-01-01 | 26 | 727 | 44 | 181 | 66 | 718 |
 
 ## Release assets
 
@@ -161,4 +161,4 @@ Install metadata for cosign lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:31:22Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:08:33Z._
