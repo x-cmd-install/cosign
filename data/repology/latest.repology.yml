@@ -1,14 +1,32 @@
-- repo: stalix
-  srcname: bin/cosign
-  binname: bin/cosign
-  visiblename: bin/cosign
-  version: 3.1.6
-  origversion: null
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: cosign
+  binnames:
+    - cosign
+    - golang-github-sigstore-cosign-dev
+    - golang-github-sigstore-cosign-v3-dev
+  visiblename: cosign
+  version: 3.1.1
+  origversion: 3.1.1-3
   status: outdated
   maintainers:
-    - anton@samokhvalov.xyz
+    - team+pkg-go@tracker.debian.org
+    - simon@josefsson.org
   categories:
-    - bin
+    - misc
+- repo: nix_stable_25_11
+  srcname: cosign
+  visiblename: cosign
+  version: 3.0.6
+  origversion: null
+  status: outdated
+  summary: Container Signing CLI with support for ephemeral keys and Sigstore signing
+  maintainers:
+    - thomas@gerbet.me
+    - hello+nixpkgs@j-k.io
+    - developerguyn@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_24
   subrepo: community
   srcname: cosign
@@ -187,9 +205,9 @@
     - cosign
     - cosign-debuginfo
   visiblename: cosign
-  version: 3.1.6
-  origversion: 3.1.6-alt1
-  status: outdated
+  version: 3.1.7
+  origversion: 3.1.7-alt1
+  status: newest
   summary: Container Signing, Verification and Storage in an OCI registry
   maintainers:
     - fl0pp5@altlinux.org
@@ -325,29 +343,13 @@
     - simon@josefsson.org
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: cosign
-  binnames:
-    - cosign
-    - golang-github-sigstore-cosign-dev
-    - golang-github-sigstore-cosign-v3-dev
-  visiblename: cosign
-  version: 3.1.1
-  origversion: 3.1.1-3
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - simon@josefsson.org
-  categories:
-    - misc
 - repo: freebsd
   srcname: security/cosign
   binname: cosign
   visiblename: security/cosign
-  version: 3.1.6
-  origversion: 3.1.6_1
-  status: outdated
+  version: 3.1.7
+  origversion: null
+  status: newest
   summary: Signing OCI containers and other artifacts using Sigstore
   maintainers:
     - bofh@freebsd.org
@@ -459,9 +461,9 @@
   srcname: security/cosign
   binname: cosign
   visiblename: cosign
-  version: 3.1.6
+  version: 3.1.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Container Signing
   maintainers:
     - judaew@macports
@@ -503,23 +505,10 @@
   summary: Container Signing with support for ephemeral keys and Sigstore signing
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: cosign
-  visiblename: cosign
-  version: 3.0.6
-  origversion: null
-  status: outdated
-  summary: Container Signing CLI with support for ephemeral keys and Sigstore signing
-  maintainers:
-    - thomas@gerbet.me
-    - hello+nixpkgs@j-k.io
-    - developerguyn@gmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: cosign
   visiblename: cosign
-  version: 3.1.3
+  version: 3.1.6
   origversion: null
   status: outdated
   summary: Container Signing CLI with support for ephemeral keys and Sigstore signing
@@ -532,9 +521,9 @@
 - repo: nix_stable_26_11
   srcname: cosign
   visiblename: cosign
-  version: 3.1.6
+  version: 3.1.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Container Signing CLI with support for ephemeral keys and Sigstore signing
   maintainers:
     - thomas@gerbet.me
@@ -545,9 +534,9 @@
 - repo: nix_unstable
   srcname: cosign
   visiblename: cosign
-  version: 3.1.6
+  version: 3.1.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Container Signing CLI with support for ephemeral keys and Sigstore signing
   maintainers:
     - thomas@gerbet.me
@@ -586,21 +575,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: cosign
-  binnames:
-    - cosign
-    - golang-github-sigstore-cosign-dev
-  visiblename: cosign
-  version: 3.1.1
-  origversion: 3.1.1-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - simon@josefsson.org
-  categories:
-    - universe/misc
 - repo: opensuse_security_tumbleweed
   srcname: cosign
   binnames:
@@ -612,7 +586,7 @@
     - cosign-zsh-completion
   visiblename: cosign
   version: 3.1.6
-  origversion: 3.1.6-80.2
+  origversion: 3.1.6-80.3
   status: outdated
   summary: Container Signing, Verification and Storage in an OCI registry
   licenses:
@@ -654,6 +628,17 @@
     - fallback-mnt-spack@repology
   licenses:
     - Apache-2.0
+- repo: stalix
+  srcname: bin/cosign
+  binname: bin/cosign
+  visiblename: bin/cosign
+  version: 3.1.6
+  origversion: null
+  status: outdated
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: stalix_dev
   srcname: bin/cosign
   binname: bin/cosign
@@ -665,6 +650,21 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: cosign
+  binnames:
+    - cosign
+    - golang-github-sigstore-cosign-dev
+  visiblename: cosign
+  version: 3.1.1
+  origversion: 3.1.1-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - simon@josefsson.org
+  categories:
+    - universe/misc
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
   srcname: cosign
@@ -681,6 +681,18 @@
     - simon@josefsson.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: cosign-git
+  binname: cosign-git
+  visiblename: cosign-git
+  version: 2.0.1.r9.ga8f57b66
+  origversion: 2.0.1.r9.ga8f57b66-1
+  status: rolling
+  summary: Container Signing, Verification and Storage in an OCI registry
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - Apache
 - repo: wakemeops
   subrepo: secops
   binname: cosign
@@ -739,6 +751,46 @@
   subrepo: secops
   binname: cosign
   visiblename: cosign
+  version: 3.0.2
+  origversion: 3.0.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: secops
+  binname: cosign
+  visiblename: cosign
+  version: 3.0.1
+  origversion: 3.0.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: secops
+  binname: cosign
+  visiblename: cosign
+  version: 2.6.1
+  origversion: 2.6.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: secops
+  binname: cosign
+  visiblename: cosign
+  version: 2.6.0
+  origversion: 2.6.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: secops
+  binname: cosign
+  visiblename: cosign
   version: 2.5.3
   origversion: 2.5.3-1~ops2deb
   status: legacy
@@ -779,42 +831,27 @@
   subrepo: secops
   binname: cosign
   visiblename: cosign
-  version: 2.4.3
-  origversion: 2.4.3-1~ops2deb
+  version: 3.0.5
+  origversion: 3.0.5-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
   vulnerable: true
-- repo: wakemeops
-  subrepo: secops
-  binname: cosign
-  visiblename: cosign
-  version: 2.4.2
-  origversion: 2.4.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: secops
-  binname: cosign
-  visiblename: cosign
-  version: 2.4.1
-  origversion: 2.4.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: spack
+- repo: deepin_25
+  subrepo: community
   srcname: cosign
+  binnames:
+    - cosign
+    - golang-github-sigstore-cosign-dev
   visiblename: cosign
-  version: 2.2.4
-  origversion: null
+  version: 2.5.0
+  origversion: 2.5.0-2
   status: outdated
   maintainers:
-    - fallback-mnt-spack@repology
-  licenses:
-    - Apache-2.0
+    - team+pkg-go@tracker.debian.org
+    - simon@josefsson.org
+  categories:
+    - misc
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -1208,6 +1245,29 @@
   licenses:
     - Apache-2.0
   vulnerable: true
+- repo: wakemeops
+  subrepo: secops
+  binname: cosign
+  visiblename: cosign
+  version: 3.0.4
+  origversion: 3.0.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: cosign
+  visiblename: cosign
+  version: 2.5.0
+  origversion: 2.5.0-150400.3.27.1
+  status: legacy
+  summary: Container Signing, Verification and Storage in an OCI registry
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: chocolatey
   binname: Cosign
   visiblename: Cosign
@@ -1242,35 +1302,6 @@
   version: 2.6.3
   origversion: 2.6.3-1
   status: legacy
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - simon@josefsson.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: cosign
-  visiblename: cosign
-  version: 2.0.1
-  origversion: 2.0.1-150400.3.11.1
-  status: legacy
-  summary: Container Signing, Verification and Storage in an OCI registry
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: deepin_25
-  subrepo: community
-  srcname: cosign
-  binnames:
-    - cosign
-    - golang-github-sigstore-cosign-dev
-  visiblename: cosign
-  version: 2.5.0
-  origversion: 2.5.0-2
-  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - simon@josefsson.org
@@ -1318,19 +1349,6 @@
     - Apache-2.0
   categories:
     - app-containers
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: cosign
-  visiblename: cosign
-  version: 1.12.0
-  origversion: 1.12.0-150400.3.6.1
-  status: legacy
-  summary: Container Signing, Verification and Storage in an OCI registry
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: liguros_stable
   srcname: app-containers/cosign
@@ -1463,6 +1481,19 @@
   srcname: cosign
   visiblename: cosign
   version: 2.0.1
+  origversion: 2.0.1-150400.3.11.1
+  status: legacy
+  summary: Container Signing, Verification and Storage in an OCI registry
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: cosign
+  visiblename: cosign
+  version: 2.0.1
   origversion: 2.0.1-150400.3.9.1
   status: legacy
   summary: Container Signing, Verification and Storage in an OCI registry
@@ -1523,6 +1554,19 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: cosign
+  visiblename: cosign
+  version: 1.12.0
+  origversion: 1.12.0-150400.3.6.1
+  status: legacy
+  summary: Container Signing, Verification and Storage in an OCI registry
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: cosign
@@ -1542,19 +1586,6 @@
   visiblename: cosign
   version: 2.4.0
   origversion: 2.4.0-150400.3.23.1
-  status: legacy
-  summary: Container Signing, Verification and Storage in an OCI registry
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: cosign
-  visiblename: cosign
-  version: 2.5.0
-  origversion: 2.5.0-150400.3.27.1
   status: legacy
   summary: Container Signing, Verification and Storage in an OCI registry
   licenses:
@@ -1614,8 +1645,18 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: wakemeops
+  subrepo: secops
+  binname: cosign
+  visiblename: cosign
+  version: 3.0.3
+  origversion: 3.0.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: cosign
   binnames:
     - cosign
@@ -1631,7 +1672,7 @@
     - misc
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: cosign
   binnames:
     - cosign
@@ -1695,6 +1736,17 @@
   categories:
     - Networking/File transfer
   vulnerable: true
+- repo: spack
+  srcname: cosign
+  visiblename: cosign
+  version: 2.2.4
+  origversion: null
+  status: outdated
+  maintainers:
+    - fallback-mnt-spack@repology
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: ubuntu_25_04
   subrepo: plucky/universe
   srcname: cosign
@@ -1747,8 +1799,8 @@
   subrepo: secops
   binname: cosign
   visiblename: cosign
-  version: 3.0.5
-  origversion: 3.0.5-1~ops2deb
+  version: 2.4.3
+  origversion: 2.4.3-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -1757,8 +1809,8 @@
   subrepo: secops
   binname: cosign
   visiblename: cosign
-  version: 3.0.4
-  origversion: 3.0.4-1~ops2deb
+  version: 2.4.2
+  origversion: 2.4.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -1767,48 +1819,8 @@
   subrepo: secops
   binname: cosign
   visiblename: cosign
-  version: 3.0.3
-  origversion: 3.0.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: secops
-  binname: cosign
-  visiblename: cosign
-  version: 3.0.2
-  origversion: 3.0.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: secops
-  binname: cosign
-  visiblename: cosign
-  version: 3.0.1
-  origversion: 3.0.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: secops
-  binname: cosign
-  visiblename: cosign
-  version: 2.6.1
-  origversion: 2.6.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: secops
-  binname: cosign
-  visiblename: cosign
-  version: 2.6.0
-  origversion: 2.6.0-1~ops2deb
+  version: 2.4.1
+  origversion: 2.4.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
