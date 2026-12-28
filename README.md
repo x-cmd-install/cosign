@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,568 · **Forks**: 881 · **Open issues**: 1,257 · **Contributors**: 271
+- **Stars**: 6,572 · **Forks**: 881 · **Open issues**: 1,257 · **Contributors**: 271
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 43 | 21 | 6 | 14 | 43 |
-| last60d | 2026-10-28 | 4 | 84 | 22 | 10 | 19 | 90 |
-| 90d | 2026-09-28 | 5 | 106 | 23 | 13 | 25 | 110 |
-| last180d | 2026-06-30 | 9 | 197 | 30 | 36 | 29 | 197 |
-| 360d | 2026-01-01 | 15 | 372 | 41 | 83 | 46 | 363 |
-| last720d | 2025-01-06 | 26 | 723 | 46 | 180 | 67 | 717 |
+| 30d | 2026-11-28 | 2 | 43 | 21 | 5 | 14 | 37 |
+| last60d | 2026-10-29 | 4 | 84 | 22 | 10 | 19 | 86 |
+| 90d | 2026-09-29 | 5 | 106 | 23 | 11 | 25 | 102 |
+| last180d | 2026-07-01 | 9 | 195 | 30 | 34 | 29 | 184 |
+| 360d | 2026-01-02 | 15 | 372 | 41 | 83 | 46 | 355 |
+| last720d | 2025-01-07 | 26 | 723 | 46 | 179 | 67 | 714 |
 
 ## Release assets
 
@@ -152,22 +152,6 @@ Lowest-scoring checks:
 | [cosign_checksums.txt.sigstore.json](https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign_checksums.txt.sigstore.json) | 6.2 KiB | `other` |
 | [release-cosign.pub](https://github.com/sigstore/cosign/releases/download/v3.1.7/release-cosign.pub) | 178 B | `other` |
 
-## Distribution status
-
-Reported by **138** distros on [repology.org](https://repology.org/project/cosign). **8** are ✅ on the latest upstream release, **85** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.1.1` | ⚠️ outdated |
-| Debian 14 | `3.1.1` | ⚠️ outdated |
-| Debian 13 | `2.5.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.6.2` | ⚠️ outdated |
-| Arch | `3.1.3` | ⚠️ outdated |
-| Homebrew | `3.1.7` | ✅ latest |
-| Nix unstable | `3.1.7` | ✅ latest |
-| Alpine edge | `3.1.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.1.6` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for cosign lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cosign` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -177,4 +161,4 @@ Install metadata for cosign lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:35Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:12Z._
