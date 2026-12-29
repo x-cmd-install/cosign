@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.7` (2026-12-17)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-28
 - **Assets in release**: 83
 
 ## Popularity
 
-- **Stars**: 6,572 · **Forks**: 881 · **Open issues**: 1,257 · **Contributors**: 271
+- **Stars**: 6,577 · **Forks**: 883 · **Open issues**: 1,257 · **Contributors**: 271
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 3316 · **Open PRs**: 47 · **Closed issues**: 1132 · **Open issues**: 125 · **Commits**: 3356
+- **Releases**: 80 · **Merged PRs**: 3320 · **Open PRs**: 46 · **Closed issues**: 1132 · **Open issues**: 125 · **Commits**: 3360
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 43 | 21 | 5 | 14 | 37 |
-| last60d | 2026-10-29 | 4 | 84 | 22 | 10 | 19 | 86 |
-| 90d | 2026-09-29 | 5 | 106 | 23 | 11 | 25 | 102 |
-| last180d | 2026-07-01 | 9 | 195 | 30 | 34 | 29 | 184 |
-| 360d | 2026-01-02 | 15 | 372 | 41 | 83 | 46 | 355 |
-| last720d | 2025-01-07 | 26 | 723 | 46 | 179 | 67 | 714 |
+| 30d | 2026-11-29 | 2 | 47 | 20 | 5 | 14 | 0 |
+| last60d | 2026-10-30 | 4 | 88 | 21 | 10 | 19 | 0 |
+| 90d | 2026-09-30 | 5 | 110 | 22 | 11 | 25 | 0 |
+| last180d | 2026-07-02 | 9 | 198 | 29 | 34 | 29 | 0 |
+| 360d | 2026-01-03 | 15 | 375 | 40 | 83 | 46 | 0 |
+| last720d | 2025-01-08 | 26 | 725 | 45 | 179 | 66 | 717 |
 
 ## Release assets
 
@@ -161,4 +161,4 @@ Install metadata for cosign lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:12Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:19:33Z._
